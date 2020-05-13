@@ -1,4 +1,4 @@
-![](https://github.com/mysensors-rus/MySensors_example/blob/master/img/mys_NRF5.png)
+[[images/nrf5/nrf5.png]]
 
 Содержание
 =================
