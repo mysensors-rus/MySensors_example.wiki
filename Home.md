@@ -1,5 +1,5 @@
 
-[[imahes/Home/logo.png]]
+[[images/Home/logo.png]]
 
 Это Wiki главного [телеграмм канала @mysensors_rus](https://t.me/mysensors_rus "телеграмм канала @mysensors_rus") официального русского сообщества MySensors 
 
