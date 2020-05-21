@@ -27,3 +27,23 @@
 #define MY_RF24_CE_PIN  10
 #define MY_RF24_CS_PIN  9
 ```
+
+## Магия OTA
+
+Вообще-то OTA в Мусе довольно жалкое зрелище, как впрочем и во всех сетях предназначенных для передачи коротких пакетов данных.
+*Вкратце*: гемморойно, долго, крайне не надежно.
+
+Однако, если скетч уже в продакшене, а девайс - в ~~заднице~~ совершенно недоступном для перепрошивки по проводам месте - может оно того и стоит. 
+
+* MYSBootloader (без флеша, зато нельзя прошивать через USB) @Andrew
+  
+  Прошивается через USBasp 
+  [[images/nrf24/usbasp_connect.jpg]]
+  
+  [Попутно толковая ссылка на перепрошивку самого USBasp (китайского кривого клона) до новой версии](https://www.instructables.com/id/How-to-Update-the-Firmware-on-a-Cheap-USBasp-Clone/)
+
+  Скачать архив с платой с [гита](https://github.com/mysensors/MySensorsBootloaderRF24/tree/development) разработчика. Содержимое файла boards.txt втавить в конец одноименного файла в c:\Program Files (x86)\Arduino\hardware\arduino\avr\ или в
+  c:\Users\\*ИмяПользователя*\AppData\Local\Arduino15\packages\arduino\hardware\avr\1.8.2\ (зависит от версии Arduino IDE)
+  В той же папке, зайти в подпапку bootloaders и создать там папку MySensors. Перекинуть все файлы *.hex из hex/ скачаного архива в созданную папку. 
+  
+  В Arduino IDE должно после перезагрузки стать так [[images/nrf24/ota_arduinoide.png]]
